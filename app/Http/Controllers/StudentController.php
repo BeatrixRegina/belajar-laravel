@@ -8,6 +8,8 @@ use App\Models\Student; //import model Student
 use App\Models\Teacher;
 use App\Models\Activity;
 
+//marshel suka ice cream 
+
 class StudentController extends Controller
 {
     public function index(){
